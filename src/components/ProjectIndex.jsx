@@ -8,8 +8,10 @@ export const num = (i) => `(${String(i + 1).padStart(3, '0')})`;
 export const shortTitle = (p) => p.title.split(',')[0];
 
 /**
- * Scroll changes are kept calm on purpose (colour change + crossfade only):
- * moving or scrambling large type while scrolling read as glitchy.
+ * The 'View project' tag sits in a fixed-width slot: its scramble used to
+ * change the tag's width, which resized the title column and made the big
+ * titles re-wrap/jump many times a second. Titles only animate with
+ * transform + colour (no layout change); the cover crossfades.
  *
  * Numbered work index (AUGE "Works" pattern). The active project's cover sits
  * in a pinned frame; it follows hover/focus and, while scrolling, whichever
@@ -76,7 +78,7 @@ export default function ProjectIndex() {
                 <span className="index__title">{shortTitle(p)}</span>
                 <span className="label index__cat">{p.category}</span>
                 <span className="tag index__tag" aria-hidden="true">
-                  <DecryptedText text="View project" speed={30} maxIterations={8} animateOn="hover" />
+                  <DecryptedText text="View project" speed={30} maxIterations={10} animateOn="view" sequential revealDirection="start" key={i === active ? `a${i}` : `i${i}`} />
                 </span>
                 <img className="index__thumb" src={p.cover.src} alt="" width={p.cover.w} height={p.cover.h} loading="lazy" />
               </Link>

@@ -590,7 +590,8 @@ em {
 .index__link {
   position: relative;
   display: grid;
-  grid-template-columns: 4.5rem 1fr auto;
+  /* Fixed tag column: the scramble can't resize the title column. */
+  grid-template-columns: 4.5rem minmax(0, 1fr) 8.4rem;
   grid-template-areas:
     'num title tag'
     'num cat tag';
@@ -617,9 +618,12 @@ em {
   line-height: 0.88;
   font-size: clamp(2.1rem, 5.2vw, 5.8rem);
   /* Inactive rows are grey (≥3:1 on the paper for large text); the active row
-     turns ink. Colour only — no movement — so scrolling stays steady. */
+     darkens and eases slightly right. Transform + colour only, so no reflow. */
   color: #858580;
-  transition: color 0.35s ease;
+  transform: translateX(0);
+  transition:
+    color 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .index__cat {
@@ -630,12 +634,18 @@ em {
 .index__tag {
   grid-area: tag;
   align-self: center;
+  justify-self: end;
+  /* Fixed size: scrambled letters can't change its width (or the layout). */
+  width: 8.4rem;
+  justify-content: center;
+  overflow: hidden;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.35s ease;
 }
 
 .index__row.is-active .index__title {
   color: var(--ink);
+  transform: translateX(0.1em);
 }
 
 .index__row.is-active .index__tag {
@@ -1680,6 +1690,14 @@ em {
       'num thumb'
       'num tag';
     row-gap: 10px;
+  }
+
+  .index__tag {
+    justify-self: start;
+  }
+
+  .index__row.is-active .index__title {
+    transform: none;
   }
 
   .index__title {
