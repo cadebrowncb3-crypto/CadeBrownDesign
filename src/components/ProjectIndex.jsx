@@ -8,6 +8,9 @@ export const num = (i) => `(${String(i + 1).padStart(3, '0')})`;
 export const shortTitle = (p) => p.title.split(',')[0];
 
 /**
+ * Scroll changes are kept calm on purpose (colour change + crossfade only):
+ * moving or scrambling large type while scrolling read as glitchy.
+ *
  * Numbered work index (AUGE "Works" pattern). The active project's cover sits
  * in a pinned frame; it follows hover/focus and, while scrolling, whichever
  * row crosses the middle of the screen. On phones each row shows its image.
@@ -49,17 +52,6 @@ export default function ProjectIndex() {
     { scope: ref }
   );
 
-  // Reveal the newly active cover with a short mask wipe.
-  useGSAP(
-    () => {
-      const mm = gsap.matchMedia();
-      mm.add(FULL_MOTION, () => {
-        const img = ref.current.querySelector(`.index__frame img[data-i="${active}"]`);
-        if (img) gsap.fromTo(img, { clipPath: 'inset(100% 0% 0% 0%)', scale: 1.08 }, { clipPath: 'inset(0% 0% 0% 0%)', scale: 1, duration: 0.9, ease: 'power4.out' });
-      });
-    },
-    { scope: ref, dependencies: [active] }
-  );
 
   return (
     <section ref={ref} className="index" aria-labelledby="index-title">
@@ -84,7 +76,7 @@ export default function ProjectIndex() {
                 <span className="index__title">{shortTitle(p)}</span>
                 <span className="label index__cat">{p.category}</span>
                 <span className="tag index__tag" aria-hidden="true">
-                  <DecryptedText text="View project" speed={30} maxIterations={10} animateOn="view" sequential revealDirection="start" key={i === active ? `a${i}` : `i${i}`} />
+                  <DecryptedText text="View project" speed={30} maxIterations={8} animateOn="hover" />
                 </span>
                 <img className="index__thumb" src={p.cover.src} alt="" width={p.cover.w} height={p.cover.h} loading="lazy" />
               </Link>
