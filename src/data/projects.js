@@ -141,12 +141,12 @@ export const projects = [
       },
       {
         type: 'grid',
-        label: 'Social & stickers',
+        label: 'Social',
         columns: 3,
         images: [
-          img('/images/momentum3/instagram-feed.webp', 1122, 1402, 'Phone showing the momentum³ Instagram feed with skateboarding and surfing posts captioned “Never idle”.'),
+          img('/images/momentum3/instagram-champion.webp', 1121, 1403, 'Phone showing a momentum³ Instagram post: a black, white and yellow collage poster reading “Champion” for Nyjah Huston, ranked 01 for the 2026 season.'),
           img('/images/momentum3/instagram-countdown.webp', 1440, 1800, 'Phone showing a momentum³ Instagram post: a black-and-white collage countdown reading “21 days until drop-in”.'),
-          img('/images/momentum3/sticker-collection.webp', 1254, 1254, 'Sticker sheet of black-and-white Momentum3 die-cut stickers: wordmarks, pixel-arrow marks and mountain shapes.')
+          img('/images/momentum3/instagram-athletes.webp', 1600, 2000, 'Phone showing a momentum³ Instagram post introducing athlete Mason Broussard: a torn-paper collage with his portrait, a surfing photo and “Never idle”.')
         ]
       }
     ],

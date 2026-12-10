@@ -59,3 +59,9 @@ in `source-images/original-backgrounds/` (not deployed).
 Left with their backgrounds on purpose: the beanie/cap/hoodie model photos, scenes (arch, tower,
 surfer, Cold Blooded flat-lay), the three logo marks, and the Gala program (its
 navy fabric texture can't be separated cleanly from the shadow).
+
+The Momentum³ Social row now shows the Champion (Nyjah Huston) and athlete
+(Mason Broussard) Instagram mockups, background removed the same way; their
+originals are in `source-images/momentum3/`. They replaced the earlier feed
+mockup and sticker sheet (originals of those remain in
+`source-images/original-backgrounds/`).
