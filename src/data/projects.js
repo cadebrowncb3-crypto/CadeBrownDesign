@@ -117,14 +117,23 @@ export const projects = [
     )
       },
       {
-        type: 'feature',
+        type: 'grid',
         label: 'Event',
-        image: img(
-          '/images/momentum3/watersports-tower.webp',
-          1536,
-          1024,
-          'Wooden judging tower in the surf wrapped in black and yellow Momentum3 banners, with jet skis below and green mountains behind.'
-        )
+        columns: 2,
+        images: [
+          img(
+            '/images/momentum3/watersports-tower.webp',
+            1536,
+            1024,
+            'Wooden judging tower in the surf wrapped in black and yellow Momentum3 banners, with jet skis below and green mountains behind.'
+          ),
+          img(
+            '/images/momentum3/event-cubes.webp',
+            2400,
+            2389,
+            'Three stacked Momentum3 wayfinding cubes in black and yellow, with arrows to Athletes, Audience and Merch and a map of the skate bowl, street park and merch area; a skater in white stands beside them holding a pink skateboard.'
+          )
+        ]
       },
       {
         type: 'grid',
@@ -135,6 +144,10 @@ export const projects = [
           img('/images/momentum3/beanie-model.webp', 1359, 1800, 'Model wearing the black and yellow Momentum3 beanie with a black hooded jacket.'),
           img('/images/momentum3/cap.webp', 1507, 2000, 'Black five-panel Momentum3 cap with yellow contrast stitching, embroidered pixel-arrow mark and MOMENTUM³ wordmark, brown leather strap.'),
           img('/images/momentum3/cap-model.webp', 1362, 1800, 'Model wearing the black Momentum3 five-panel cap with the yellow embroidered logo and a black hooded jacket.'),
+          img('/images/momentum3/tee-flat.webp', 520, 686, 'Black Momentum3 T-shirt laid flat, with a small yellow starburst graphic around the pixel-arrow mark on the chest.'),
+          img('/images/momentum3/tee-model.webp', 511, 680, 'Model wearing the black Momentum3 T-shirt with the yellow starburst chest graphic.'),
+          img('/images/momentum3/tee-angled.webp', 517, 686, 'Black Momentum3 T-shirt from an angle, showing the yellow starburst chest graphic and the small woven label at the hem.'),
+          img('/images/momentum3/tee-detail.webp', 514, 680, 'Close-up of the yellow starburst graphic on the black T-shirt: zebra-striped rays around the pixel-arrow mark.'),
           img('/images/momentum3/hoodie.webp', 1494, 2000, 'White hoodie with black sleeve panels and a black-and-yellow Momentum3 graphic band across the chest reading “EST 2026”.'),
           img('/images/momentum3/lanyard-badge.webp', 2000, 1760, 'Yellow Momentum3 lanyard with distressed black wordmark print, holding a collage-style athlete credential listing name, country and stance.')
         ]
@@ -142,11 +155,17 @@ export const projects = [
       {
         type: 'grid',
         label: 'Social',
-        columns: 3,
+        columns: 4,
+        // Tiles match the video's studio backdrop so the looping video blends in.
+        tint: '#ece9e4',
         images: [
           img('/images/momentum3/instagram-champion.webp', 1121, 1403, 'Phone showing a momentum³ Instagram post: a black, white and yellow collage poster reading “Champion” for Nyjah Huston, ranked 01 for the 2026 season.'),
           img('/images/momentum3/instagram-countdown.webp', 1440, 1800, 'Phone showing a momentum³ Instagram post: a black-and-white collage countdown reading “21 days until drop-in”.'),
-          img('/images/momentum3/instagram-athletes.webp', 1600, 2000, 'Phone showing a momentum³ Instagram post introducing athlete Mason Broussard: a torn-paper collage with his portrait, a surfing photo and “Never idle”.')
+          img('/images/momentum3/instagram-athletes.webp', 1600, 2000, 'Phone showing a momentum³ Instagram post introducing athlete Mason Broussard: a torn-paper collage with his portrait, a surfing photo and “Never idle”.'),
+          img('/images/momentum3/instagram-motion-poster.webp', 1120, 1402, 'Animated momentum³ Instagram post on a phone: skate, surf and snowboard clips cycle in a black frame and end on the pixel-arrow mark and “Never IDL3”.', {
+            video: '/images/momentum3/instagram-motion.mp4',
+            poster: '/images/momentum3/instagram-motion-poster.webp'
+          })
         ]
       },
       {

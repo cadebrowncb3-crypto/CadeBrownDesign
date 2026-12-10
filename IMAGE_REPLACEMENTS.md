@@ -65,3 +65,15 @@ The Momentum³ Social row now shows the Champion (Nyjah Huston) and athlete
 originals are in `source-images/momentum3/`. They replaced the earlier feed
 mockup and sticker sheet (originals of those remain in
 `source-images/original-backgrounds/`).
+
+### Momentum³ additions (cubes, T-shirt, Instagram video)
+- `event-cubes.webp`: flattened from `M3-Cubes.psd` (6430 px; scaled to 2400 px) with the
+  studio backdrop removed. The 134 MB PSD is over GitHub's 100 MB file limit, so a
+  full-resolution flattened copy is kept in `source-images/momentum3/M3-Cubes-flattened.webp`
+  instead; keep the PSD itself on your computer.
+- `tee-flat`, `tee-model`, `tee-angled`, `tee-detail`: the four photos of the T-shirt sheet,
+  split at its gutters (flat and angled shots cut out). Each panel is ~520 px wide, so they
+  display no larger than ~1.25× that; a higher-resolution export would let them show bigger.
+  Sheet original: `source-images/momentum3/tee-sheet-original.webp`.
+- `instagram-motion.mp4`: the Instagram video, used as-is (H.264, silent, 12 s), re-packaged
+  so it starts streaming immediately; `instagram-motion-poster.webp` is its first frame.

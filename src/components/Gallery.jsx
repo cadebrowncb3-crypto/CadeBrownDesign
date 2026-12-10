@@ -1,8 +1,9 @@
 import RevealImage from './RevealImage';
+import LoopVideo from './LoopVideo';
 
 const Figure = ({ image, delay, sizes, className = '' }) => (
   <figure className={`figure ${className}`}>
-    <RevealImage image={image} delay={delay} sizes={sizes} />
+    {image.video ? <LoopVideo image={image} /> : <RevealImage image={image} delay={delay} sizes={sizes} />}
     {image.caption && (
       <figcaption className="figure__caption">
         {image.caption}
@@ -95,7 +96,11 @@ export default function Gallery({ sections }) {
           <SectionHead section={section} />
           <div className={`gallery__grid gallery__grid--${section.columns} ${section.bleed ? 'gallery__grid--bleed' : ''}`}>
             {section.images.map((image, i) => (
-              <div className={`gallery__cell ${image.flushBottom ? 'gallery__cell--flush' : ''}`} key={image.src}>
+              <div
+                className={`gallery__cell ${image.flushBottom ? 'gallery__cell--flush' : ''}`}
+                style={section.tint ? { background: section.tint } : undefined}
+                key={image.src}
+              >
                 <Figure image={image} delay={i * 0.12} sizes={`(min-width: 900px) ${Math.round(100 / section.columns)}vw, 100vw`} />
               </div>
             ))}

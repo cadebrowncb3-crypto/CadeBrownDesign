@@ -1062,6 +1062,38 @@ em {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.gallery__grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1099px) {
+  .gallery__grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Looping gallery video: its studio backdrop is feathered into the tile so
+   it reads as one surface with the cut-out images beside it. */
+.loopvideo {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.loopvideo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--ar);
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+  mask-composite: intersect;
+}
+
 .gallery__cell {
   display: flex;
   align-items: center;
@@ -1791,7 +1823,8 @@ em {
 
 @media (max-width: 599px) {
   .gallery__grid--2,
-  .gallery__grid--3 {
+  .gallery__grid--3,
+  .gallery__grid--4 {
     grid-template-columns: 1fr;
   }
 
