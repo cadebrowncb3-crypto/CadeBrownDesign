@@ -58,8 +58,7 @@ export default function About() {
         <div className="ahead__aside">
           <p className="label">(About) {site.name}</p>
           <p className="ahead__statement">
-            I’m a designer who builds stories you can <em>feel</em>, cinematic, <em>structured</em>, and a little{' '}
-            <em>unruly</em> in all the right ways.
+            {about.intro}
           </p>
         </div>
       </section>

@@ -1437,11 +1437,6 @@ em {
   letter-spacing: -0.035em;
 }
 
-.ahead__statement em {
-  color: var(--yellow);
-  font-size: 1.1em;
-}
-
 .abody {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
