@@ -13,21 +13,6 @@ import Footer from '../components/Footer';
 import { projects } from '../data/projects';
 import { about, site } from '../data/site';
 
-/** Sets the given words of a sentence in the italic serif accent. */
-const emphasize = (text, words) =>
-  text.split(/(\s+)/).map((w, k) => {
-    const bare = w.replace(/[^\p{L}]/gu, '');
-    if (!words.includes(bare)) return w;
-    const [lead, trail] = w.split(bare);
-    return (
-      <span key={k}>
-        {lead}
-        <em>{bare}</em>
-        {trail}
-      </span>
-    );
-  });
-
 /** Hero card that cycles through the projects (AUGE's rotating "View project"). */
 function FeatureCycler() {
   const [i, setI] = useState(0);
@@ -121,7 +106,6 @@ export default function Home() {
           <p className="label">
             {site.tagline}
           </p>
-          <p className="hero__statement">{emphasize(about.intro, ['feel', 'unruly'])}</p>
         </div>
 
         <FeatureCycler />
