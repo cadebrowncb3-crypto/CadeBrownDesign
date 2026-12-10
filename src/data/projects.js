@@ -148,6 +148,16 @@ export const projects = [
           img('/images/momentum3/instagram-countdown.webp', 1440, 1800, 'Phone showing a momentum³ Instagram post: a black-and-white collage countdown reading “21 days until drop-in”.'),
           img('/images/momentum3/instagram-athletes.webp', 1600, 2000, 'Phone showing a momentum³ Instagram post introducing athlete Mason Broussard: a torn-paper collage with his portrait, a surfing photo and “Never idle”.')
         ]
+      },
+      {
+        type: 'grid',
+        label: 'Posters',
+        columns: 3,
+        images: [
+          img('/images/momentum3/poster-built-for-the-moment.webp', 1600, 2000, 'Momentum3 poster: a model in the white Momentum3 hoodie, eyes covered by a torn strip showing a snowboarder, over a collage of mountains, nets, yellow shapes and “Built for the moment³”.'),
+          img('/images/momentum3/poster-momentum-collage.webp', 1600, 2000, 'Momentum3 poster: a torn-paper collage in yellow, black and grey with a skateboarder, the stacked MOME/NTUM³ wordmark and pixel-arrow marks on white.'),
+          img('/images/momentum3/poster-never-idle.webp', 1600, 2000, 'Momentum3 poster: a yellow and black collage reading “Never IDL3” with a snowboarder, a face and the wordmark, laid over graph paper.')
+        ]
       }
     ],
     missing: [
