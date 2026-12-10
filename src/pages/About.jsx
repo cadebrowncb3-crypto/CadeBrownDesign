@@ -17,7 +17,6 @@ export default function About() {
       const mm = gsap.matchMedia();
       mm.add(FULL_MOTION, () => {
         gsap.from('.ahead__word', { yPercent: 105, duration: 1.3, ease: 'power4.out', stagger: 0.08, delay: 0.35 });
-        gsap.from('.ahead__aside > *', { y: 24, opacity: 0, duration: 1, ease: 'power4.out', stagger: 0.08, delay: 0.7 });
         gsap.fromTo(
           '.aphoto',
           { clipPath: 'inset(100% 0% 0% 0%)' },
@@ -55,12 +54,6 @@ export default function About() {
             <span className="ahead__word">Hello</span>
           </span>
         </h1>
-        <div className="ahead__aside">
-          <p className="label">(About) {site.name}</p>
-          <p className="ahead__statement">
-            {about.intro}
-          </p>
-        </div>
       </section>
 
       <section className="abody" aria-label="Biography">

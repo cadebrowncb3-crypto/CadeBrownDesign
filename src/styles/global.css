@@ -1,7 +1,7 @@
 /* ------------------------------------------------------------------
    Cade Brown — Design Portfolio · "Index & Object" redesign
    Warm paper + ink + one highlighter-yellow accent. Archivo (display),
-   Instrument Sans (text, labels), Instrument Serif italic (accents).
+   Instrument Sans (text, labels).
    ------------------------------------------------------------------ */
 
 :root {
@@ -17,7 +17,6 @@
 
   --font-display: 'Archivo Variable', 'Archivo', 'Arial Narrow', system-ui, sans-serif;
   --font-sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
 
   --pad: clamp(16px, 2.2vw, 36px);
   --g: clamp(14px, 1.6vw, 28px);
@@ -79,13 +78,6 @@ ol {
 button {
   font: inherit;
   color: inherit;
-}
-
-em {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: 0;
 }
 
 :focus-visible {
@@ -780,15 +772,16 @@ em {
 .statement__keys {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.2em 0.5em;
+  gap: 0.2em 0.45em;
+  font-weight: 500;
   font-size: clamp(2rem, 5vw, 5.2rem);
   line-height: 1;
+  letter-spacing: -0.035em;
   color: var(--yellow);
 }
 
 .statement__keys li:not(:last-child)::after {
   content: ',';
-  font-family: var(--font-serif);
 }
 
 .statement :focus-visible,
@@ -1397,44 +1390,28 @@ em {
 .ahead {
   min-height: 92svh;
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-template-rows: 1fr auto;
-  column-gap: var(--g);
+  place-items: center;
   padding: var(--top) var(--pad) clamp(20px, 3vw, 40px);
 }
 
 .ahead__title {
-  grid-column: 1 / -1;
-  grid-row: 1;
-  align-self: center;
   font-family: var(--font-display);
   font-weight: 800;
   font-stretch: 96%;
   text-transform: uppercase;
   letter-spacing: -0.05em;
   line-height: 0.8;
-  /* "HELLO" measures ~3.13em */
-  font-size: min(calc((100vw - 2 * var(--pad)) / 3.34), 34rem);
+  /* "HELLO" measures ~3.13em; leave a little room either side */
+  font-size: min(calc((100vw - 2 * var(--pad)) / 3.6), 34rem);
   color: var(--yellow);
-  margin-left: -0.05em;
+  text-align: center;
+  /* the H's side bearing sits the ink right of centre; pull it back */
+  position: relative;
+  left: -0.04em;
 }
 
 .ahead__word {
   display: inline-block;
-}
-
-.ahead__aside {
-  grid-column: 6 / -1;
-  grid-row: 2;
-  display: grid;
-  gap: 16px;
-}
-
-.ahead__statement {
-  font-weight: 500;
-  font-size: clamp(1.5rem, 3vw, 3.2rem);
-  line-height: 1.05;
-  letter-spacing: -0.035em;
 }
 
 .abody {
@@ -1782,9 +1759,6 @@ em {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .ahead__aside {
-    grid-column: 1 / -1;
-  }
 
   .aphoto,
   .abody__text {

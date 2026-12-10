@@ -151,12 +151,12 @@ export default function Home() {
         ))}
       </section>
 
-      {/* ---------- Disciplines strip ---------- */}
-      <section className="strip" aria-label="Disciplines">
-        <p className="visually-hidden">Editorial systems, branding, layout and album package design.</p>
+      {/* ---------- Award strip ---------- */}
+      <section className="strip" aria-label="Award">
+        <p className="visually-hidden">William Dunlop Merit Award.</p>
         <div aria-hidden="true">
           <ScrollVelocity
-            texts={['Editorial systems ✦ Branding ✦ Layout ✦ Album package design ✦']}
+            texts={['William Dunlop Merit Award ✦']}
             velocity={40}
             className="strip__text"
             numCopies={4}
@@ -185,13 +185,13 @@ export default function Home() {
         />
         <ul className="statement__keys" aria-label="Approach">
           <li>
-            <em>clarity</em>
+            clarity
           </li>
           <li>
-            <em>tension</em>
+            tension
           </li>
           <li>
-            <em>personality</em>
+            personality
           </li>
         </ul>
         <Link to="/about" className="tag tag--link tag--onblack">
