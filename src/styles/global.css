@@ -1469,6 +1469,47 @@ button {
   border-top-color: var(--line-on-black);
 }
 
+/* ---------- Privacy / Terms ---------- */
+
+.legal {
+  padding-top: var(--top);
+}
+
+.legal__body {
+  max-width: 44rem;
+  padding: 0 var(--pad) clamp(48px, 8vw, 120px);
+}
+
+.legal__body h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.045em;
+  line-height: 0.86;
+  font-size: clamp(3rem, 12vw, 9rem);
+  margin-bottom: 18px;
+}
+
+.legal__body h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 2.2em 0 0.5em;
+}
+
+.legal__body p {
+  line-height: 1.55;
+  margin-bottom: 0.8em;
+}
+
+.legal__body a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.legal__body code {
+  font-size: 0.9em;
+}
+
 /* ---------- Lightbox ---------- */
 
 .lightbox {

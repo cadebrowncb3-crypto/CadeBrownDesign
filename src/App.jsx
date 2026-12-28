@@ -11,6 +11,7 @@ import Home from './pages/Home';
 import Project from './pages/Project';
 import About from './pages/About';
 import NotFound from './pages/NotFound';
+import Legal from './pages/Legal';
 
 /** Reset scroll on navigation, honour #contact links, and re-measure triggers. */
 function RouteEffects() {
@@ -71,6 +72,8 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/work/:slug" element={<ProjectRoute />} />
             <Route path="/about" element={<About />} />
+            <Route path="/privacy" element={<Legal page="privacy" key="privacy" />} />
+            <Route path="/terms" element={<Legal page="terms" key="terms" />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </LightboxProvider>
