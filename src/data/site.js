@@ -5,7 +5,7 @@
 export const site = {
   name: 'Cade Brown',
   tagline: 'Design Portfolio',
-  email: 'Cadebrowncb3@gmail.com',
+  email: 'cadebrowndesign@gmail.com',
   phoneDisplay: '(251) 382-8150',
   phoneHref: 'tel:+12513828150',
   // The PDF lists "@Badecrown" without naming the platform, so it is shown as
